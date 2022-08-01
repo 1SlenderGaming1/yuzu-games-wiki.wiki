@@ -1,4 +1,5 @@
-## Azure Striker Gunvolt 3 works very well and can be played from start to finish.
+## Summary
+Azure Striker Gunvolt 3 works very well and can be played from start to finish with no workarounds.
 
 #### Issues:
 
