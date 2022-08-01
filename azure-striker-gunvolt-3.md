@@ -1,13 +1,13 @@
 ## Summary
 Azure Striker Gunvolt 3 works very well and can be played from start to finish with no workarounds.
 
-#### Issues:
+## Issues:
 
 * Rare stuttering on some systems.
 
-#### Screenshots:
+## Screenshots:
 
-![TitleScreen](https://user-images.githubusercontent.com/39316039/182078534-795000fe-36a8-4991-ac51-0b62b3763a36.png)
-![LevelSelect](https://user-images.githubusercontent.com/39316039/182078680-1d81f2f7-7719-4256-b7d2-a7ab2ebd9de8.png)
-![GameplayTeleport](https://user-images.githubusercontent.com/39316039/182078692-94edea56-1825-480f-88a7-d18272b4d344.png)
-![GameplaySpecial](https://user-images.githubusercontent.com/39316039/182078696-aa335fbb-1059-4755-9984-d61e796d3425.png)
+![titlescreen](https://user-images.githubusercontent.com/39316039/182242296-48b1e99b-1300-44a4-a438-52231550eeb2.png)
+![level select](https://user-images.githubusercontent.com/39316039/182242309-b179a631-a2fb-4d61-9ee8-75fbef328645.png)
+![gameplay](https://user-images.githubusercontent.com/39316039/182242315-c513f78c-8db9-48ce-9a42-6c22de261cbc.png)
+![boss fight](https://user-images.githubusercontent.com/39316039/182242343-07c25617-487a-4b2d-b5e0-8fea17062c7d.png)
